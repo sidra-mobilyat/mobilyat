@@ -1,0 +1,63 @@
+/* ==========================================================================
+   SIDRA MOBILYAT — animations.css
+   Subtle, premium motion. Everything is disabled under reduced-motion.
+   ========================================================================== */
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(26px); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slowZoom { from { transform: scale(1.08); } to { transform: scale(1); } }
+@keyframes cardIn {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes dialogIn {
+  from { opacity: 0; transform: translateY(18px) scale(.985); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes imgSwap { from { opacity: 0; transform: scale(.985); } to { opacity: 1; transform: none; } }
+
+/* Hero entrance */
+.hero__media img { animation: slowZoom 2.4s var(--ease) both; }
+.hero__brand-img { animation: fadeUp 1s var(--ease) both; }
+.hero__eyebrow, .hero h1, .hero__lead, .hero__actions { animation: fadeUp 1s var(--ease) both; }
+.hero__eyebrow { animation-delay: .15s; }
+.hero h1 { animation-delay: .3s; }
+.hero__lead { animation-delay: .5s; }
+.hero__actions { animation-delay: .7s; }
+.page-head .crumbs, .page-head h1, .page-head p { animation: fadeUp .9s var(--ease) both; }
+.page-head h1 { animation-delay: .1s; }
+.page-head p { animation-delay: .2s; }
+
+/* Scroll reveal — only hidden when JS is running, so no-JS users see everything */
+.js .reveal {
+  opacity: 0; transform: translateY(28px);
+  transition: opacity .9s var(--ease) var(--d, 0ms), transform .9s var(--ease) var(--d, 0ms);
+}
+.js .reveal.is-visible { opacity: 1; transform: none; }
+
+/* Gallery grid re-render */
+.masonry.is-entering .g-card { animation: cardIn .6s var(--ease) both; animation-delay: calc(var(--i, 0) * 45ms); }
+
+/* Dialogs */
+.detail[open] { animation: dialogIn .45s var(--ease) both; }
+.detail[open]::backdrop { animation: fadeIn .4s var(--ease) both; }
+.lightbox[open] { animation: fadeIn .35s var(--ease) both; }
+.lb-figure img.is-swapping { animation: imgSwap .45s var(--ease) both; }
+
+/* Icon micro-motion */
+.why-item__icon { transform-origin: center; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    transition-delay: 0ms !important;
+  }
+  .js .reveal { opacity: 1; transform: none; }
+}
