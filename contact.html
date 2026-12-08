@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>پەیوەندیێ ب مە بکە | سیدرا مۆبیلیات</title>
+  <meta name="description" content="پەیوەندیێ ب سیدرا مۆبیلیات بکە ب واتسئاپی یان تەلەفۆنێ بۆ دیزاینەکا تایبەت بۆ خانوویێ تە.">
+  <meta name="theme-color" content="#38251C">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ckb_IQ">
+  <meta property="og:site_name" content="SIDRA MOBILYAT — سیدرا مۆبیلیات">
+  <meta property="og:title" content="پەیوەندیێ ب مە بکە | سیدرا مۆبیلیات">
+  <meta property="og:description" content="پەیوەندیێ ب سیدرا مۆبیلیات بکە ب واتسئاپی یان تەلەفۆنێ بۆ دیزاینەکا تایبەت بۆ خانوویێ تە.">
+  <meta property="og:image" content="assets/images/hero.jpg">
+  <link rel="icon" type="image/png" href="assets/logo/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Noto+Kufi+Arabic:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <script>document.documentElement.classList.add('js');</script>
+
+</head>
+<body data-page="contact">
+<a class="skip-link" href="#main">دەستپێکرن ژ ناڤەرۆکێ</a>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="index.html" aria-label="SIDRA MOBILYAT — سەرەکی">
+      <img class="logo__mark" src="assets/logo/s-logo-160.png" alt="SIDRA MOBILYAT" width="48" height="48">
+      <span class="logo__text"><span class="logo__latin">SIDRA MOBILYAT</span><span class="logo__ku">سیدرا مۆبیلیات</span></span>
+    </a>
+    <nav class="nav" id="primaryNav" aria-label="مینیوا سەرەکی">
+      <ul class="nav__list"><li><a class="nav__link" data-nav="home" href="index.html">سەرەکی</a></li><li><a class="nav__link" data-nav="designs" href="designs.html">دیزاین</a></li><li><a class="nav__link" data-nav="categories" href="index.html#categories">پشک</a></li><li><a class="nav__link" data-nav="about" href="about.html">دەربارەی مە</a></li><li class="nav__cta-mobile"><a class="btn btn--gold btn--block" data-nav="contact" href="contact.html">پەیوەندیێ ب مە بکە</a></li></ul>
+    </nav>
+    <div class="site-header__actions">
+      <a class="btn btn--gold header-cta" data-nav="contact" href="contact.html">پەیوەندیێ ب مە بکە</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="ڤەکرنا مینیوێ">
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="page-head grain">
+    <div class="container">
+      <ol class="crumbs"><li><a href="index.html">سەرەکی</a></li><li aria-current="page">پەیوەندیێ ب مە بکە</li></ol>
+      <h1>پەیوەندیێ ب مە بکە</h1>
+      <p>دیزاینا خۆ بۆ مە بڕێکە یان هزرا خۆ بێژە. بلەزترین ڕێگا واتسئاپە.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container contact-layout">
+      <div class="reveal">
+        <h2 class="sr-only">فۆرما پەیوەندیێ</h2>
+        <form class="form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="fName">ناڤێ تەواو</label>
+            <input id="fName" name="name" type="text" autocomplete="name" aria-describedby="eName" required>
+            <span class="field__error" id="eName" role="alert"></span>
+          </div>
+          <div class="field">
+            <label for="fPhone">ژمارا تەلەفۆنێ</label>
+            <input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" placeholder="07XX XXX XXXX" aria-describedby="ePhone" required>
+            <span class="field__error" id="ePhone" role="alert"></span>
+          </div>
+          <div class="field">
+            <label for="fCategory">پشکا دیزاینێ <small>(ب حەزا خۆ)</small></label>
+            <select id="fCategory" name="category"><option value="">هەلبژێرە</option></select>
+          </div>
+          <div class="field">
+            <label for="fMessage">پەیام</label>
+            <textarea id="fMessage" name="message" aria-describedby="eMessage" required placeholder="دیزاین، پیڤان یان هەر هویرکاتیەکێ تو دڤێی بێژی…"></textarea>
+            <span class="field__error" id="eMessage" role="alert"></span>
+          </div>
+          <p class="form__note">ئەڤ فۆرمە چ زانیاریان ل سەر سێرڤەری هەلناگریت و ئیمەیلی ژی ناڕێکیت. پشتی تژی کرنێ، پەیاما تە د واتسئاپی دا ئامادە دبیت و تو ب خۆ دڕێکی.</p>
+          <button class="btn btn--dark" type="submit"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.04 0C5.5 0 .2 5.3.2 11.84c0 2.09.55 4.13 1.59 5.93L0 24l6.4-1.68a11.8 11.8 0 0 0 5.64 1.44h.01c6.54 0 11.84-5.3 11.84-11.84 0-3.16-1.23-6.13-3.37-8.44zM12.05 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.8 1 1.01-3.7-.24-.38a9.9 9.9 0 0 1-1.52-5.28c0-5.46 4.45-9.9 9.92-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.9-9.86 9.9zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.09 3.19 5.06 4.47.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg> ڕێکرن ب واتسئاپی</button>
+          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <aside class="info-card reveal" aria-labelledby="infoTitle">
+        <h2 id="infoTitle">زانیاریێن پەیوەندیێ</h2>
+        <ul class="info-list">
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><div><span dir="ltr" style="display:inline-block;unicode-bidi:isolate" data-phone>07XX XXX XXXX</span><small>تەلەفۆن</small></div></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.04 0C5.5 0 .2 5.3.2 11.84c0 2.09.55 4.13 1.59 5.93L0 24l6.4-1.68a11.8 11.8 0 0 0 5.64 1.44h.01c6.54 0 11.84-5.3 11.84-11.84 0-3.16-1.23-6.13-3.37-8.44zM12.05 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.8 1 1.01-3.7-.24-.38a9.9 9.9 0 0 1-1.52-5.28c0-5.46 4.45-9.9 9.92-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.9-9.86 9.9zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.09 3.19 5.06 4.47.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg><div><a data-wa href="https://wa.me/">واتسئاپ</a><small>بلەزترین ڕێکا پەیوەندیێ</small></div></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.7 4.53-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg><div><a data-social="facebook" href="https://www.facebook.com/">فەیسبووک</a><small>پەیجا مە</small></div></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg><div><a data-social="instagram" href="https://www.instagram.com/">ئینستاگرام</a><small>پڕۆژەیێن مە ببینە</small></div></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><div><span data-address>ناونیشانێ جهێ کاری — ل ڤێرە دانی</span><small>ناونیشان</small></div></li>
+        </ul>
+        <a class="btn btn--wa btn--block" data-wa data-wa-text="سلاڤ، حەز دکەم دیزاینەکا تایبەت بۆ خانوویێ خۆ چێکەم." href="https://wa.me/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.04 0C5.5 0 .2 5.3.2 11.84c0 2.09.55 4.13 1.59 5.93L0 24l6.4-1.68a11.8 11.8 0 0 0 5.64 1.44h.01c6.54 0 11.84-5.3 11.84-11.84 0-3.16-1.23-6.13-3.37-8.44zM12.05 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.8 1 1.01-3.7-.24-.38a9.9 9.9 0 0 1-1.52-5.28c0-5.46 4.45-9.9 9.92-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.9-9.86 9.9zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.09 3.19 5.06 4.47.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg> پەیوەندی ب واتسئاپی</a>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="logo" href="index.html" aria-label="SIDRA MOBILYAT">
+          <img class="logo__mark" src="assets/logo/s-logo-160.png" alt="SIDRA MOBILYAT" width="48" height="48">
+          <span class="logo__text"><span class="logo__latin">SIDRA MOBILYAT</span><span class="logo__ku">سیدرا مۆبیلیات</span></span>
+        </a>
+        <p>براندەکێ دیزاین و دارتاشیێ یە بۆ مۆبیلیا و دیکۆرا ناڤخۆیی، کو ب هویربینی و داهێنان دیزاینەکا تایبەت بۆ خانوویێ تە چێدکەت.</p>
+        <p class="footer__slogan">جوانی د هویرکاتیان دایە</p>
+        <div class="social">
+          <a data-wa href="https://wa.me/" aria-label="واتسئاپ"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.04 0C5.5 0 .2 5.3.2 11.84c0 2.09.55 4.13 1.59 5.93L0 24l6.4-1.68a11.8 11.8 0 0 0 5.64 1.44h.01c6.54 0 11.84-5.3 11.84-11.84 0-3.16-1.23-6.13-3.37-8.44zM12.05 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.8 1 1.01-3.7-.24-.38a9.9 9.9 0 0 1-1.52-5.28c0-5.46 4.45-9.9 9.92-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.9-9.86 9.9zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.09 3.19 5.06 4.47.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg></a>
+          <a data-social="instagram" href="https://www.instagram.com/" aria-label="ئینستاگرام"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></a>
+          <a data-social="tiktok" href="https://www.tiktok.com/" aria-label="تیکتۆک"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"/></svg></a>
+        </div>
+      </div>
+      <nav aria-label="لینکێن بلەز">
+        <h2 class="footer__title">لینک</h2>
+        <ul class="footer__links">
+          <li><a href="index.html">سەرەکی</a></li>
+          <li><a href="designs.html">هەمی دیزاین</a></li>
+          <li><a href="index.html#categories">پشک</a></li>
+          <li><a href="about.html">دەربارەی مە</a></li>
+          <li><a href="contact.html">پەیوەندیێ ب مە بکە</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="پشکێن دیزاینێ">
+        <h2 class="footer__title">پشکێن دیزاینێ</h2>
+        <ul class="footer__links" data-render="footer-categories">
+          <li><a href="designs.html">هەمی پشک</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer__title">پەیوەندی</h2>
+        <ul class="footer__contact">
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span><span class="footer__phone" dir="ltr" data-phone>07XX XXX XXXX</span></span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.04 0C5.5 0 .2 5.3.2 11.84c0 2.09.55 4.13 1.59 5.93L0 24l6.4-1.68a11.8 11.8 0 0 0 5.64 1.44h.01c6.54 0 11.84-5.3 11.84-11.84 0-3.16-1.23-6.13-3.37-8.44zM12.05 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.8 1 1.01-3.7-.24-.38a9.9 9.9 0 0 1-1.52-5.28c0-5.46 4.45-9.9 9.92-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.9-9.86 9.9zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.09 3.19 5.06 4.47.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg><a data-wa href="https://wa.me/">واتسئاپ</a></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg><a data-social="instagram" href="https://www.instagram.com/">ئینستاگرام</a></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"/></svg><a data-social="tiktok" href="https://www.tiktok.com/">تیکتۆک</a></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span data-address>ناونیشانێ جهێ کاری — ل ڤێرە دانی</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> سیدرا مۆبیلیات. هەمی ماف پاراستینە.</span>
+      <span style="margin-bottom: 30px;" class="footer__designed">Designed by <a href="https://janansabah.github.io/PORTFOLIO/" target="_blank" rel="noopener noreferrer" class="footer__janan-link">Janan Sabah</a></span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="زڤرین بۆ سەری"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<a class="wa-float" data-wa href="https://wa.me/" aria-label="پەیوەندی ب واتسئاپی"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.04 0C5.5 0 .2 5.3.2 11.84c0 2.09.55 4.13 1.59 5.93L0 24l6.4-1.68a11.8 11.8 0 0 0 5.64 1.44h.01c6.54 0 11.84-5.3 11.84-11.84 0-3.16-1.23-6.13-3.37-8.44zM12.05 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.8 1 1.01-3.7-.24-.38a9.9 9.9 0 0 1-1.52-5.28c0-5.46 4.45-9.9 9.92-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.9-9.86 9.9zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.09 3.19 5.06 4.47.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg><span>واتسئاپ</span></a>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
