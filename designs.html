@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>هەمی دیزاین | سیدرا مۆبیلیات</title>
+  <meta name="description" content="هەمی دیزاینێن سیدرا مۆبیلیات ببینە: مەتبەخ، ژوورا نڤستنێ، دیواری TV، دەرگەهێ دارین و گەلەک تشتێن دی. بگەڕێ و فلتەر بکە.">
+  <meta name="theme-color" content="#38251C">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ku_TR">
+  <meta property="og:site_name" content="SIDRA MOBILYAT — سیدرا مۆبیلیات">
+  <meta property="og:title" content="هەمی دیزاین | سیدرا مۆبیلیات">
+  <meta property="og:description" content="هەمی دیزاینێن سیدرا مۆبیلیات ببینە: مەتبەخ، ژوورا نڤستنێ، دیواری TV، دەرگەهێ دارین و گەلەک تشتێن دی. بگەڕێ و فلتەر بکە.">
+  <meta property="og:image" content="assets/images/s.jpg">
+  <link rel="icon" type="image/png" href="assets/logo/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Noto+Kufi+Arabic:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="designs">
+<a class="skip-link" href="#main">دەستپێکرن ژ ناڤەرۆکێ</a>
+<main id="main">
+  <section class="page-head grain">
+    <div class="container">
+      <ol class="crumbs"><li><a href="index.html">سەرەکی</a></li><li aria-current="page">هەمی دیزاین</li></ol>
+      <h1>هەمی دیزاین</h1>
+      <p>پشکەکێ هەلبژێرە، پاشی کلیکێ ل سەر وێنەی بکە دا هویرکاتیان ببینی.</p>
+    </div>
+  </section>
+  <div class="toolbar">
+    <div class="container toolbar__inner">
+      <div class="toolbar__row">
+        <p class="gallery-count" id="galleryCount" aria-live="polite"></p>
+      </div>
+      <div class="chips" id="categoryChips" role="group" aria-label="فلتەر ل گۆرەی پشکێ"></div>
+    </div>
+  </div>
+  <section class="gallery" aria-label="گالەریا دیزاینان">
+    <div class="container">
+      <div class="masonry" id="galleryGrid"></div>
+      <div class="gallery-empty" id="galleryEmpty" hidden>
+        <h2>چ دیزاین نەهاتنە دیتن</h2>
+        <p>هیڤیدارم پشکەکا دی هەلبژێری.</p>
+        <button class="btn btn--outline" type="button" id="galleryReset">نیشاندانا هەمی دیزاینان</button>
+      </div>
+    </div>
+  </section>
+</main>
+<dialog class="detail" id="detailDialog" tabindex="-1" autofocus aria-labelledby="detailTitle">
+  <div class="detail__bar">
+    <button class="btn-text" type="button" id="detailBack"><i data-icon="arrow"></i> زڤرین بۆ گالەریێ</button>
+    <button class="icon-btn" type="button" id="detailClose" aria-label="گرتن"><i data-icon="close"></i></button>
+  </div>
+  <div class="detail__body">
+    <div class="detail__gallery">
+      <button class="detail__main media" type="button" id="detailMain" aria-label="دیتنا وێنەی ب شاشا تەمام"><img id="detailImg" src="" alt=""></button>
+      <div class="detail__thumbs" id="detailThumbs"></div>
+    </div>
+    <div class="detail__info">
+      <span class="tag" id="detailCat"></span>
+      <h2 id="detailTitle"></h2>
+      <p id="detailDesc"></p>
+      <p class="detail__note">بۆ زانیاریێن پتر، بهای و دیزاینا تایبەت ب پیڤانا جهێ تە، ب واتسئاپێ ڕا بنڤیسە.</p>
+      <a class="btn btn--dark" id="detailWa" href="https://wa.me/" target="_blank" rel="noopener noreferrer"><i data-icon="wa"></i> پسیار ب واتسئاپی</a>
+      <div class="detail__nav">
+        <button type="button" id="detailPrev" data-dir="prev"><i data-icon="arrow"></i> دیزاینا بەری وێ</button>
+        <button type="button" id="detailNext" data-dir="next">دیزاینا پاشتر <i data-icon="arrow"></i></button>
+      </div>
+    </div>
+  </div>
+</dialog>
+<dialog class="lightbox" id="lightbox" aria-label="نیشاندانا وێنەی ب شاشا تەمام">
+  <button class="icon-btn lb-close" type="button" id="lbClose" aria-label="گرتن"><i data-icon="close"></i></button>
+  <div class="lb-count" id="lbCount" aria-live="polite"></div>
+  <button class="icon-btn lb-nav lb-prev" type="button" id="lbPrev" aria-label="وێنەیێ بەری وێ"><i data-icon="arrow"></i></button>
+  <figure class="lb-figure">
+    <img id="lbImg" src="" alt="">
+    <p class="lb-missing" id="lbMissing" hidden>ئەڤ وێنەیە نە یێ بەردەستە.</p>
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <button class="icon-btn lb-nav lb-next" type="button" id="lbNext" aria-label="وێنەیێ پاشتر"><i data-icon="arrow"></i></button>
+</dialog>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/gallery.js"></script>
+</body>
+</html>
