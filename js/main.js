@@ -40,7 +40,6 @@
     $$('img', root).forEach((img) => { if (img.getAttribute('src') && img.complete && !img.naturalWidth) markBroken(img); });
 
   /* ------------------------------------------------ Shared header and footer */
-  const CONTACT = 'پەیوەندیێ ب مە بکە';
   // [page key, href, nav label, optional footer label]
   const NAV = [
     ['home', 'index.html', 'سەرەکی'],
